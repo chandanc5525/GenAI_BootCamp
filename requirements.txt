@@ -1,0 +1,9 @@
+torch
+torchvision
+torchinfo
+numpy 
+pandas 
+scikit-learn
+matplotlib
+seaborn 
+chandan-aiops
