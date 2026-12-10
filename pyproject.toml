@@ -1,0 +1,17 @@
+[project]
+name = "genai-bootcamp"
+version = "1.0.0"
+description = "GenAI and Introduction to Agentic AI BootCamp"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chandan-aiops>=1.5.5",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "scikit-learn>=1.10.0",
+    "seaborn>=0.13.2",
+    "torch>=2.15.0",
+    "torchinfo>=1.8.0",
+    "torchvision>=0.29.2",
+]
