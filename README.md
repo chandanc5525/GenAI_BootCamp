@@ -26,7 +26,9 @@ Every topic follows the same four-part pattern.
 
 * https://github.com/chandanc5525/PythonProgramming/tree/main/PythonProgramming_BootCamp
 
+* https://github.com/chandanc5525/MachineLearning_Operations/tree/main/LectureNotes_PDF 
 
+* https://github.com/chandanc5525/AI_Agent_Engineering_Sessions
 
 ---
 # Featured Project: chandan-aiops
@@ -34,7 +36,7 @@ Every topic follows the same four-part pattern.
 chandan-aiops
 
 chandan-aiops is the companion project to this BootCamp. Where the BootCamp teaches how to build models, chandan-aiops addresses how to run them reliably: deployment, monitoring, automation, and lifecycle management for AI systems in production.
-
+ 
 Readers who complete the BootCamp are encouraged to continue with chandan-aiops to see these concepts applied in an operational setting.
 
 ---
